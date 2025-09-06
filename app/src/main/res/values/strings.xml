@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">laboratorio7</string>
+    <string name="title_notifications">Notificaciones</string>
+    <string name="filters_title">Tipos de notificaciones</string>
+    <string name="filter_informativas">Informativas</string>
+    <string name="filter_capacitaciones">Capacitaciones</string>
+    <string name="filter_recordatorios">Recordatorios</string>
+    <string name="filter_alertas">Alertas</string>
+</resources>
